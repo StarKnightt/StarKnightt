@@ -1,4 +1,4 @@
-<img src="assets/horizon.svg" alt="the horizon right now in India" width="100%">
+<img src="https://www.prasen.dev/api/horizon" alt="the horizon right now in India" width="100%">
 
 <a href="https://prasen.dev/cli"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
